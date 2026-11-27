@@ -219,5 +219,11 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Generated e-commerce data and Spark output
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*
+!data/processed/.gitkeep
+
 # Streamlit
 .streamlit/secrets.toml
